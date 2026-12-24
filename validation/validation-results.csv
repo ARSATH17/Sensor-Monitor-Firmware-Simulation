@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
 T01,Normal input,24 records processed with 11 NORMAL and 13 ALERT,24 records processed with 11 NORMAL and 13 ALERT,PASS,evidence/normal-test-result.png
 T02,Empty input,ERROR: Input file is empty,ERROR: Input file is empty,PASS,evidence/empty-test-result.png
-T03,Negative sensor value,ERROR: Negative sensor value or threshold,Pending,PENDING,evidence/invalid-test-result.png
+T03,Negative sensor value,ERROR: Negative sensor value or threshold,ERROR: Negative sensor value or threshold,PASS,evidence/invalid-test-result.png
