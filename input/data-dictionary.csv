@@ -1,0 +1,7 @@
+field_name,description,unit,example
+sample_id,Synthetic sample identifier,None,SAMPLE-0001
+timestamp,Date and time of sensor reading,UTC,2026-01-01T08:00:00Z
+sensor,Sensor type,None,voltage
+value,Measured sensor value,As provided in practice data,12
+threshold,Maximum allowed comparison value,Same unit as value,15
+status,Original sample status,None,open
